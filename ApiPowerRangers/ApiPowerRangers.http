@@ -1,0 +1,6 @@
+@ApiPowerRangers_HostAddress = http://localhost:5191
+
+GET {{ApiPowerRangers_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
